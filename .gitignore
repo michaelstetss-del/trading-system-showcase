@@ -1,0 +1,5 @@
+﻿MEMORY.md
+chats/
+.claude/
+*.log
+.env
