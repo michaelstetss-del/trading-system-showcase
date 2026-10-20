@@ -168,9 +168,9 @@ Every agent can say "here is what the data shows." No agent can say "here is wha
 
 ## Built For
 
-This system was built for a prop firm funded account environment (The5%ers Bootcamp 100K, Stage 2) where strict daily and weekly drawdown constraints apply and discipline failures compound quickly.
+This system was built for a prop firm funded account environment 
 
-It runs live. ARCHITECT monitors a real account. WARDEN has audited real open trades. PATTERN has analyzed a real trade journal (18 trades, Jan–Mar 2026 cohort, 61% win rate, 1.09 profit factor).
+It runs live. ARCHITECT monitors a real account. WARDEN has audited real open trades. PATTERN has analyzed a real trade journal 
 
 ---
 
